@@ -1,4 +1,5 @@
 
+
 # Electricity Bill Calculator
 
 ## Project Description
@@ -26,3 +27,6 @@ electricity_bill_calculator.py
 
 ## Author
 Kalpana
+The following screenshot shows the sample output of the Electricity Bill Calculator.
+
+![Electricity Bill Output](Screenshot_20261221_100705.png)
